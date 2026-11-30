@@ -124,11 +124,11 @@ A EAP decompõe todo o ecossistema do LabControl 4.0 em 8 macro-pacotes de traba
 | **GOV-07** | Backup, Recuperação e Rollback | `labcontrol-docs` | @victorgeroto | [#15](https://github.com/labControl4-0/labcontrol-docs/issues/15) | `docs/governanca/backup-rollback.md` |
 | **GOV-08** | Matriz Controle-Evidência e PDF | `labcontrol-docs` | @giovanimiamotob | [#16](https://github.com/labControl4-0/labcontrol-docs/issues/16) | `docs/plano-governanca-ti.pdf` |
 | **GOV-09** | Avaliação e Defesa Individual | `labcontrol-docs` | @victorgeroto | [#17](https://github.com/labControl4-0/labcontrol-docs/issues/17) | `docs/governanca/defesa-individual.md` |
-| **SEC-01** | Auditoria de Segredos Versionados | `labcontrol-docs` | @victorgeroto | [#18](https://github.com/labControl4-0/labcontrol-docs/issues/18) | `docs/seguranca/auditoria-segredos.md` |
+| **SEC-01** | Auditoria de Segredos Versionados | `labcontrol-docs` | @victorgeroto | [#18](https://github.com/labControl4-0/labcontrol-docs/issues/18) | `docs/seguranca/avaliacao-segredos-dados-versionados.md` |
 | **SEC-02** | Modelagem de Ameaças STRIDE | `labcontrol-docs` | @giovanimiamotob | [#19](https://github.com/labControl4-0/labcontrol-docs/issues/19) | `docs/seguranca/modelagem-ameacas.md` |
-| **SEC-03** | Escopo e Ambiente de Pentest | `labcontrol-docs` | @victorgeroto | [#20](https://github.com/labControl4-0/labcontrol-docs/issues/20) | `docs/seguranca/escopo-pentest.md` |
-| **SEC-04** | Avaliação Automatizada (DAST/SAST)| `labcontrol-docs` | @giovanimiamotob | [#21](https://github.com/labControl4-0/labcontrol-docs/issues/21) | `docs/seguranca/evidencias/dast-autenticado.md` |
-| **SEC-05** | Exploração de Vulnerabilidades | `labcontrol-docs` | @victorgeroto | [#22](https://github.com/labControl4-0/labcontrol-docs/issues/22) | `docs/seguranca/evidencias/poc-vulnerabilidades.md` |
+| **SEC-03** | Escopo e Ambiente de Pentest | `labcontrol-docs` | @victorgeroto | [#20](https://github.com/labControl4-0/labcontrol-docs/issues/20) | `docs/seguranca/escopo-metodologia.md` |
+| **SEC-04** | Avaliação Automatizada (DAST/SAST)| `labcontrol-docs` | @giovanimiamotob | [#21](https://github.com/labControl4-0/labcontrol-docs/issues/21) | `docs/evidencias/seguranca/dast-autenticado.md` |
+| **SEC-05** | Exploração de Vulnerabilidades | `labcontrol-docs` | @victorgeroto | [#22](https://github.com/labControl4-0/labcontrol-docs/issues/22) | `docs/evidencias/seguranca/pentest/relatorio-exploracao-sec05.md` |
 | **SEC-06** | Correção e Reteste de Achados | `labcontrol-docs` | @giovanimiamotob | [#23](https://github.com/labControl4-0/labcontrol-docs/issues/23) | `docs/seguranca/correcoes-reteste.md` |
 | **SEC-07** | Relatório de Pentest e Cibersegurança | `labcontrol-docs` | @giovanimiamotob | [#24](https://github.com/labControl4-0/labcontrol-docs/issues/24) | `docs/relatorio-vulnerabilidades-pentest.pdf` |
 | **BE-01 a 10** | Migração e Implementação Spring Boot | `labcontrol-api` | @ceduardooliveira | [#67 a #76](https://github.com/labControl4-0/labcontrol-api/issues) | Código Java/Spring + DTOs + Testes |

@@ -78,7 +78,7 @@ Todos os documentos regulatórios exigidos pelas disciplinas do 4º semestre est
    - Fonte Editável: [`docs/relatorio-vulnerabilidades-pentest.html`](relatorio-vulnerabilidades-pentest.html)  
    - Relatório Markdown: [`docs/relatorio-vulnerabilidades-pentest.md`](relatorio-vulnerabilidades-pentest.md)  
    - Relatório de Remediação e Reteste: [`docs/seguranca/correcoes-reteste.md`](seguranca/correcoes-reteste.md)  
-   - Evidência DAST OWASP ZAP: [`docs/seguranca/evidencias/dast-autenticado.md`](seguranca/evidencias/dast-autenticado.md)
+   - Evidência DAST OWASP ZAP: [`docs/evidencias/seguranca/dast-autenticado.md`](evidencias/seguranca/dast-autenticado.md)
 3. 📋 **Gestão de Projetos e Escopo:**  
    - EAP e Escopo: [`docs/gestao/escopo-eap.md`](gestao/escopo-eap.md)  
    - Backlog e Kanban: [`docs/gestao/backlog-kanban.md`](gestao/backlog-kanban.md)  
