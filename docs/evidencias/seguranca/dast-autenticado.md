@@ -2,7 +2,7 @@
 
 **Identificador da Entrega:** `[S4][SEC-04]`  
 **Repositório:** `labControl4-0/labcontrol-docs`  
-**Caminho do Artefato:** `docs/seguranca/evidencias/dast-autenticado.md`  
+**Caminho do Artefato:** `docs/evidencias/seguranca/dast-autenticado.md`  
 **Disciplina / Área:** Cibersegurança  
 **Responsável:** Giovani Miamoto (@giovanimiamotob)  
 **Issue de Referência:** [#21](https://github.com/labControl4-0/labcontrol-docs/issues/21)  
